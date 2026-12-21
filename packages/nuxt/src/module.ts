@@ -10,7 +10,7 @@ const materialRippleModule: NuxtModule<ModuleOptions, ModuleOptions, false> =
       name: '@material-ripple/nuxt',
       configKey: 'materialRipple',
       compatibility: {
-        nuxt: '>=4.0.0',
+        nuxt: '^4.0.0 || ^5.0.0-0',
       },
     },
     defaults: {
